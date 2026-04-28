@@ -13,7 +13,6 @@ from dataset_loader import get_dataset, DATASET_REGISTRY
 from env_vars import RESULTS_DIR, NLTK_CACHE_DIR, OPENAI_API_KEY
 from llm_eval import validate_answer_llm, extract_post_thinking, EQUALITY_TEMPLATE, validate_answer_multiple_choice
 from method_deer import method_deer
-from method_ansconv_boost import method_ansconv_boost
 from method_ansconv_consistency import method_ansconv_consistency
 from method_think_or_not import method_think_or_not
 from method_eat import method_eat
@@ -235,7 +234,6 @@ METHOD_REGISTRY: dict[str, Callable] = {
     "deer_cod": method_deer,
     "deer_budget": method_deer,
     "deer_nothinking": method_deer,
-    "ansconv_boost": method_ansconv_boost,
     "ansconv_consistency": method_ansconv_consistency,
     "think_or_not": method_think_or_not,
     "eat": method_eat,
@@ -278,7 +276,6 @@ METHOD_HYPERPARAMS: dict[str, dict[str, tuple[type, str]]] = {
         "stop_word": (str, "Stop word for reasoning chunks (e.g., Wait, Alternatively, newline)"),
         "ewt": (bool, "Require ending with think to stop early"),
     },
-    "ansconv_boost": {},
     "ansconv_consistency": {},
     "think_or_not": {
         "alpha": (float, "Alpha hyperparameter for think_or_not method"),

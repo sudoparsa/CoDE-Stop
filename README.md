@@ -51,7 +51,6 @@ srun $PYTHON_EXEC inference.py \
 	* `method_prompts.py`: Simple prompting-based approaches: step-by-step (the vanilla prompt), [chain-of-draft](https://arxiv.org/abs/2502.18600), [Nothinking](https://arxiv.org/abs/2504.09858), and budget-prompt.
 	* `method_think_or_not.py`: [Think-or-Not](https://arxiv.org/abs/2505.18237)
 	* `method_wheels`: [Stop Spinning Wheels](https://arxiv.org/abs/2508.17627)
-	* `method_ansconv_boost`: the Think Token Adjustment method from [Answer Convergence](https://arxiv.org/pdf/2506.02536)
 	* `method_ansconv_consistency`: the Answer Consistency method from [Answer Convergence](https://arxiv.org/pdf/2506.02536)
 	* `method_eat.py`: [Entropy-After-Think](https://arxiv.org/abs/2509.26522)
 	* `method_deer.py`: [Dynamic Early Exit in Reasoning Models](https://arxiv.org/abs/2504.15895)
