@@ -69,11 +69,11 @@ srun $PYTHON_EXEC inference.py \
 If you use CoDE-Stop in your research, please cite our paper:
 
 ```bibtex
-@misc{hosseini2026earlystoppinglargereasoning,
-    title={Early Stopping for Large Reasoning Models via Confidence Dynamics}, 
-    author={Parsa Hosseini and Sumit Nawathe and Mahdi Salmani and Meisam Razaviyayn and Soheil Feizi},
-	journal={arXiv preprint arXiv:2604.04930},
-    year={2026},
+@article{hosseini2026early,
+  title={Early Stopping for Large Reasoning Models via Confidence Dynamics},
+  author={Hosseini, Parsa and Nawathe, Sumit and Salmani, Mahdi and Razaviyayn, Meisam and Feizi, Soheil},
+  journal={arXiv preprint arXiv:2604.04930},
+  year={2026}
 }
 ```
 
